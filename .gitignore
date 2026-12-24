@@ -1,9 +1,0 @@
-.openai/
-__pycache__/
-*.pdf
-.env*
-*.log
-*.key
-*.pem
-*.zip
-.DS_Store
